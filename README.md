@@ -35,7 +35,3 @@ Mahasiswa Informatika yang berfokus pada pengembangan aplikasi web modern (*Full
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=argabayu-cloud&theme=tokyonight&hide_border=true" height="165" />
 </p>
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=argabayu-cloud&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
