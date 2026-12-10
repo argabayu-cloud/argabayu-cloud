@@ -29,6 +29,9 @@ Mahasiswa Informatika yang berfokus pada pengembangan aplikasi web modern (*Full
 #### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=argabayu-cloud&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=argabayu-cloud&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com?user=argabayu-cloud&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=argabayu-cloud&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
